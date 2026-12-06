@@ -59,6 +59,26 @@ Juego de carreras de patines ambientado en Monterrey, que se juega desde el nave
 
 ---
 
+## 🎛️ Bottom Force: botonera de audio para shows en vivo
+
+**[Probar Bottom Force →](https://bottom-force.lopezestebanrmx.workers.dev)** · En desarrollo desde noviembre de 2026 · Código privado
+
+App web para disparar efectos de sonido al instante durante un show en vivo, desde el celular o la PC.
+
+- **Modo Show:** botonera con pads de neón, atajos de teclado y separación entre preparar y tocar en vivo.
+- **Consola de DJ:** mezcladora con fader por botón, medidores, platos y efectos (eco, reverb, filtro, EQ y más).
+- **Control remoto:** el operador o un presentador invitado controla la botonera desde otro celular.
+- **Funciona sin internet** (PWA) y sincroniza en vivo entre dispositivos.
+- **Calidad:** más de 200 pruebas con Vitest, pruebas E2E con Playwright en celular y escritorio, y pruebas de seguridad de acceso a datos (RLS).
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+
+---
+
 ## 🌐 Sitio web de Systel MTY
 
 **[systel-web.vercel.app](https://systel-web.vercel.app)** · [Código](https://github.com/lopezestebanrmx/systel-web)
