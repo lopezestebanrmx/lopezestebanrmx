@@ -81,7 +81,7 @@ App web para disparar efectos de sonido al instante durante un show en vivo, des
 
 ## 🌐 Sitio web de Systel MTY
 
-**[systel-web.vercel.app](https://systel-web.vercel.app)** · [Código](https://github.com/lopezestebanrmx/systel-web)
+**[systelmty.com](https://systelmty.com)** · [Código](https://github.com/lopezestebanrmx/systel-web)
 
 Sitio de mi negocio de reparación a domicilio en Monterrey. Hecho con React, TypeScript y Tailwind, prerenderizado para SEO y publicado en Vercel.
 
